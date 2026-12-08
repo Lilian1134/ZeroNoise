@@ -1,0 +1,14 @@
+ZeroNoise - Freeware License
+
+Copyright (c) 2026 the ZeroNoise author. All rights reserved.
+
+You may download, install and use ZeroNoise free of charge, for personal use.
+
+You may not:
+- sell it, or redistribute it, modified or not, without the author's written permission;
+- decompile, disassemble or reverse engineer it, except where the law allows it regardless of this license;
+- remove or change this notice.
+
+ZeroNoise is provided "as is", without warranty of any kind. The author is not liable for any damage arising from its use.
+
+The third-party libraries shipped with it (Python, NumPy, Numba, llvmlite, FastAPI, Uvicorn and their dependencies) keep their own open-source licenses.
